@@ -224,7 +224,7 @@ const App = () => ({
   activeTab: null,
 
   simpleInput: "",
-  simpleFrom: "HarvardKyoto",
+  simpleFrom: "Slp1",
   simpleTo: "Devanagari",
 
   multiInput: "",
