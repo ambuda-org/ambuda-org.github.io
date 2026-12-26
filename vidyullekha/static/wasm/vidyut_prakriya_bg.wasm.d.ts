@@ -4,6 +4,7 @@ export const memory: WebAssembly.Memory;
 export const __wbg_vidyut_free: (a: number, b: number) => void;
 export const vidyut_init: () => number;
 export const vidyut_loadDhatupatha: (a: number, b: number, c: number) => number;
+export const vidyut_dhatuAntarganas: (a: number) => any;
 export const vidyut_lispCompletions: (a: number) => any;
 export const vidyut_evaluateLisp: (a: number, b: number, c: number) => any;
 export const vidyut_encodeLisp: (a: number, b: number, c: number) => any;

@@ -3096,6 +3096,15 @@ export class Vidyut {
         return ret !== 0;
     }
     /**
+     * Returns the antargana of each dhatu in the loaded dhatupatha that has one, as a list of
+     * `{ code, name, label }`. The list is empty if no dhatupatha is loaded.
+     * @returns {any}
+     */
+    dhatuAntarganas() {
+        const ret = wasm.vidyut_dhatuAntarganas(this.__wbg_ptr);
+        return ret;
+    }
+    /**
      * Returns the values that an expression accepts in its enum-valued slots (krts, taddhitas,
      * lakaras, ...), so that an editor can suggest them.
      * @returns {any}

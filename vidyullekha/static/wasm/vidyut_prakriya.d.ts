@@ -2883,6 +2883,11 @@ export class Vidyut {
    */
   loadDhatupatha(tsv: string): boolean;
   /**
+   * Returns the antargana of each dhatu in the loaded dhatupatha that has one, as a list of
+   * `{ code, name, label }`. The list is empty if no dhatupatha is loaded.
+   */
+  dhatuAntarganas(): any;
+  /**
    * Returns the values that an expression accepts in its enum-valued slots (krts, taddhitas,
    * lakaras, ...), so that an editor can suggest them.
    */
@@ -2948,6 +2953,7 @@ export interface InitOutput {
   readonly __wbg_vidyut_free: (a: number, b: number) => void;
   readonly vidyut_init: () => number;
   readonly vidyut_loadDhatupatha: (a: number, b: number, c: number) => number;
+  readonly vidyut_dhatuAntarganas: (a: number) => any;
   readonly vidyut_lispCompletions: (a: number) => any;
   readonly vidyut_evaluateLisp: (a: number, b: number, c: number) => any;
   readonly vidyut_encodeLisp: (a: number, b: number, c: number) => any;
